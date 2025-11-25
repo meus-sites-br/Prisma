@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Mia | Design & Criatividade</title>
+    
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;700;900&display=swap" rel="stylesheet">
+    <script src="https://unpkg.com/@phosphor-icons/web"></script>
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: { sans: ['Outfit', 'sans-serif'], },
+                    colors: {
+                        brand: {
+                            dark: '#001A3D',
+                            main: '#002A5E',
+                            light: '#FF9EFF', /* Rosa da Mia */
+                            accent: '#4F8BFF',
+                        }
+                    },
+                    animation: {
+                        'float': 'float 6s ease-in-out infinite',
+                        'pulse-slow': 'pulse 4s cubic-bezier(0.4, 0, 0.6, 1) infinite',
+                    },
+                    keyframes: {
+                        float: {
+                            '0%, 100%': { transform: 'translateY(0px)' },
+                            '50%': { transform: 'translateY(-15px)' },
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        body {
+            background: radial-gradient(circle at top right, #2d002d 0%, #000F26 60%, #000000 100%);
+            min-height: 100vh;
+            color: white;
+            font-family: 'Outfit', sans-serif;
+            overflow-x: hidden;
+        }
+        
+        .glass-card {
+            background: rgba(255, 158, 255, 0.03);
+            backdrop-filter: blur(20px);
+            -webkit-backdrop-filter: blur(20px);
+            border: 1px solid rgba(255, 158, 255, 0.1);
+            box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.4);
+        }
+
+        .text-glow { text-shadow: 0 0 20px rgba(255, 158, 255, 0.5); }
+    </style>
+</head>
+<body class="antialiased selection:bg-brand-light/30 selection:text-white pb-20">
+
+    <div class="fixed top-[-10%] right-[-10%] w-[500px] h-[500px] bg-brand-light/20 rounded-full blur-[120px] animate-pulse-slow -z-10"></div>
+    <div class="fixed bottom-[10%] left-[-10%] w-[400px] h-[400px] bg-purple-600/20 rounded-full blur-[100px] animate-pulse-slow -z-10"></div>
+
+    <header class="fixed w-full z-50 top-4 px-4">
+        <div class="glass-card rounded-2xl max-w-4xl mx-auto px-6 py-3 flex justify-between items-center">
+            <a href="Página inicial.html" class="flex items-center gap-2 text-gray-300 hover:text-white transition hover:-translate-x-1 font-medium">
+                <i class="ph-bold ph-arrow-left"></i> Voltar
+            </a>
+            <div class="flex items-center gap-2">
+                <i class="ph-fill ph-palette text-brand-light text-2xl"></i>
+                <span class="font-bold tracking-widest">MIA <span class="text-brand-light">DESIGN</span></span>
+            </div>
+        </div>
+    </header>
+
+    <main class="pt-32 px-6 max-w-5xl mx-auto">
+        
+        <div class="flex flex-col md:flex-row items-center gap-10 mb-20">
+            <div class="relative w-48 h-48 md:w-64 md:h-64 shrink-0 animate-float">
+                <div class="absolute inset-0 bg-brand-light blur-[60px] opacity-40 rounded-full"></div>
+                <div class="relative w-full h-full rounded-full p-1 bg-gradient-to-b from-brand-light to-transparent">
+                    <div class="w-full h-full rounded-full overflow-hidden bg-black/50 backdrop-blur-sm">
+                        <img src="IMG/MIA.png" alt="Mia" class="w-full h-full object-cover" onerror="this.src='https://cdn.leonardo.ai/users/3d565d29-7975-4c32-83c3-323456f/generations/a56c3e-mia-placeholder.jpg'">
+                    </div>
+                </div>
+            </div>
+            
+            <div class="text-center md:text-left space-y-4">
+                <div class="inline-block px-4 py-1 rounded-full border border-brand-light/30 bg-brand-light/10 text-brand-light text-xs font-bold tracking-widest uppercase">
+                    Oferta de Inauguração 🔥
+                </div>
+                <h1 class="text-4xl md:text-6xl font-black leading-tight">
+                    Design que <br><span class="text-transparent bg-clip-text bg-gradient-to-r from-brand-light to-white text-glow">Converte.</span>
+                </h1>
+                <p class="text-gray-300 text-lg max-w-lg leading-relaxed">
+                    Aproveite nossos preços especiais de lançamento. Templates profissionais com tecnologia de ponta por um valor exclusivo.
+                </p>
+            </div>
+        </div>
+
+        <div class="grid md:grid-cols-2 gap-8">
+
+            <div class="glass-card p-8 rounded-3xl relative overflow-hidden group hover:border-brand-light/50 transition-all duration-500">
+                <div class="absolute top-0 right-0 p-6 opacity-10 group-hover:opacity-20 transition-opacity">
+                    <i class="ph-fill ph-storefront text-8xl text-brand-light"></i>
+                </div>
+                
+                <h2 class="text-2xl font-bold mb-6 text-brand-light flex items-center gap-2">
+                    <i class="ph-fill ph-bag"></i> Templates de Loja
+                </h2>
+                
+                <ul class="space-y-4">
+                    <li class="flex justify-between items-center border-b border-white/10 pb-3">
+                        <span class="flex items-center gap-3"><i class="ph-bold ph-check text-green-400"></i> Shopee Oficial</span>
+                        <div class="text-right">
+                            <span class="text-xs text-gray-400 line-through block">R$ 99,90</span>
+                            <span class="font-bold text-brand-light">R$ 34,90</span>
+                        </div>
+                    </li>
+                    <li class="flex justify-between items-center border-b border-white/10 pb-3">
+                        <span class="flex items-center gap-3"><i class="ph-bold ph-check text-green-400"></i> Amazon Prime</span>
+                        <div class="text-right">
+                            <span class="text-xs text-gray-400 line-through block">R$ 109,90</span>
+                            <span class="font-bold text-brand-light">R$ 44,90</span>
+                        </div>
+                    </li>
+                    <li class="flex justify-between items-center border-b border-white/10 pb-3">
+                        <span class="flex items-center gap-3"><i class="ph-bold ph-check text-green-400"></i> Mercado Livre</span>
+                        <div class="text-right">
+                            <span class="text-xs text-gray-400 line-through block">R$ 99,90</span>
+                            <span class="font-bold text-brand-light">R$ 34,90</span>
+                        </div>
+                    </li>
+                </ul>
+
+                <div class="mt-8 p-4 bg-brand-light/10 rounded-xl border border-brand-light/20 text-center relative overflow-hidden">
+                    <div class="absolute top-0 right-0 bg-red-500 text-white text-[10px] font-bold px-2 py-1 rounded-bl-lg">MELHOR PREÇO</div>
+                    <p class="text-sm text-gray-300 mb-1">🎁 <strong>Combo Premium</strong> (As 3 lojas)</p>
+                    <p class="text-xs text-gray-400 line-through">De R$ 279,70</p>
+                    <p class="text-3xl font-black text-white">Por R$ 104,00</p>
+                </div>
+            </div>
+
+            <div class="glass-card p-8 rounded-3xl relative overflow-hidden group hover:border-purple-400/50 transition-all duration-500">
+                <div class="absolute top-0 right-0 p-6 opacity-10 group-hover:opacity-20 transition-opacity">
+                    <i class="ph-fill ph-paint-brush-broad text-8xl text-purple-400"></i>
+                </div>
+                
+                <h2 class="text-2xl font-bold mb-6 text-purple-400 flex items-center gap-2">
+                    <i class="ph-fill ph-star"></i> Personalização
+                </h2>
+                
+                <ul class="space-y-4">
+                    <li class="flex justify-between items-center border-b border-white/10 pb-3">
+                        <span class="flex items-center gap-3"><i class="ph-bold ph-magic-wand text-purple-400"></i> Loja Exclusiva (Sua Marca)</span>
+                        <span class="text-sm text-gray-400">Sob Consulta</span>
+                    </li>
+                    <li class="flex justify-between items-center border-b border-white/10 pb-3">
+                        <span class="flex items-center gap-3"><i class="ph-bold ph-image text-purple-400"></i> Chat Bot com perguntas e respostas</span>
+                        <div class="text-right">
+                            <span class="text-xs text-gray-400 line-through block">R$ 129,90</span>
+                            <span class="font-bold text-purple-300">R$ 49,90</span>
+                        </div>
+                    </li>
+                </ul>
+
+                <a href="kael.html" class="block mt-8 p-4 bg-gradient-to-r from-brand-light to-purple-600 rounded-xl text-center font-bold shadow-lg shadow-purple-500/30 hover:scale-105 transition-transform">
+                    Quero Aproveitar a Promoção
+                </a>
+            </div>
+
+        </div>
+
+        <div class="mt-12 text-center">
+            <p class="text-gray-400 mb-4">Quer ver exemplos reais rodando?</p>
+            <a href="index.html#solucoes" class="inline-flex items-center gap-2 px-6 py-3 rounded-full border border-white/20 hover:bg-white/10 transition-colors text-sm tracking-widest uppercase">
+                <i class="ph-bold ph-eye"></i> Ver Modelos Ao Vivo
+            </a>
+        </div>
+
+    </main>
+
+    <footer class="mt-20 py-8 text-center text-xs text-gray-500 border-t border-white/5">
+        © 2025 Prisma Digital. Design by Mia.
+    </footer>
+
+</body>
+</html>
